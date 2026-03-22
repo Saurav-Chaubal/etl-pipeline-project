@@ -1,0 +1,148 @@
+# ============================================================
+# 🔐 SECRET FILES — NEVER COMMIT THESE
+# ============================================================
+.env
+.env.local
+.env.production
+*.pem
+*.key
+secrets/
+
+
+# ============================================================
+# 🐳 DOCKER
+# ============================================================
+docker-compose.override.yml
+.docker/
+
+
+# ============================================================
+# 🌬️ AIRFLOW
+# ============================================================
+logs/
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+standalone_admin_password.txt
+config/airflow.cfg
+
+# Airflow generated files
+unittests.cfg
+webserver_config.py
+
+
+# ============================================================
+# 🐍 PYTHON
+# ============================================================
+# Compiled files
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+wheels/
+*.whl
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+.Python
+
+# Testing
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+nosetests.xml
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+
+
+# ============================================================
+# 🗄️ DATABASES
+# ============================================================
+*.db
+*.sqlite
+*.sqlite3
+*.sql.bak
+
+
+# ============================================================
+# 🍎 MAC SYSTEM FILES
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon?
+
+
+# ============================================================
+# 💻 IDE & EDITORS
+# ============================================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (PyCharm, IntelliJ)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+
+# ============================================================
+# 📊 DATA FILES (usually too large for GitHub)
+# ============================================================
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.json.bak
+data/raw/
+data/processed/
+
+
+# ============================================================
+# 📝 LOGS & TEMPORARY FILES
+# ============================================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+tmp/
+temp/
+
+
+# ============================================================
+# 📸 SCREENSHOTS (except the ones you want to show)
+# ============================================================
+# Uncomment below if you don't want screenshots committed
+# screenshots/
