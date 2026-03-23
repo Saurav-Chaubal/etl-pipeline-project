@@ -1,4 +1,4 @@
-isualization |
+visualization |
 | Docker | Containerized environment |
 
 ## Architecture
